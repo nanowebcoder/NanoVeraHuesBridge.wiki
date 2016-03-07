@@ -1,4 +1,4 @@
-The VeraHuesBrdige library contains two core components:  SSDPService and a Webserver.  They are described here.
+The VeraHuesBrdige library contains two core components:  SSDPService and a Webserver.  This is the heart of the system (the other projects either consume this project directly, or indirectly via RESTful service calls).  The main components of this project are described here.
 
 **SSDPService:**  This routine will attempt to listen on the Multicast UDP Ip and Ports provided to it in the configuration.  [Simple Service Discovery Protocol (SSDP) ](https://en.wikipedia.org/wiki/Simple_Service_Discovery_Protocol) allows the Amazon echo to discover the NanoHuesBridge, and with some magic, allows the service to poses as a Philips Hues device.  This service does a couple of things:
 
