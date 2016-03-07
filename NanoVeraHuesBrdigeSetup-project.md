@@ -1,0 +1,1 @@
+This is the Windows installer project that takes the primary output from the DeviceEditor, VeraHuesBridge, and NanoVeraHuesBrridge service projects and packages them into an MSI file for deployment to a target system.
