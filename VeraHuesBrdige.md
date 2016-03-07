@@ -8,7 +8,7 @@ The VeraHuesBrdige library contains two core components:  SSDPService and a Webs
 
 3. If a UDP broadcast contains the SSDP discovery phrases, it will respond with a location of an XML file.  Echo will use that XML file to learn how to talk to the software.
 
-**Webserver: ** This is a Microsoft self-hosted module that does a mix of RESTful services and handles the SSDP XML file requests.  It provides routes to 4 main areas (and 1 catch-all HttpRoute):
+**Webserver:** This is a Microsoft self-hosted module that does a mix of RESTful services and handles the SSDP XML file requests.  It provides routes to 4 main areas (and 1 catch-all HttpRoute):
 
 1. SetupApi - This handles SSDP requests for the XML file describing its service capabilities.
  
