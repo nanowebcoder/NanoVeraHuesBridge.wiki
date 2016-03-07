@@ -1,0 +1,1 @@
+This project is the Native Windows Service code project.  It allows the VeraHuesBrdige project to be run unintended and be controlled as any other native Windows Service can be controlled.  It simply reads its configuration file (and the nLog configuration file) and (optionally) starts the SSDPService engine as well as the self-hosted webserver.
