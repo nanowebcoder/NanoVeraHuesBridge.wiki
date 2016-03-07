@@ -8,8 +8,10 @@ For those with extensive linux skills, or Raspberry PI projects, a JAVA applicat
 
 However JAVA applications are not a lot of fun in a Windows environment.  They are somewhat difficult to configure and even more challenging to run as an unattended Windows service.  Enter the NanoVeraHuesBridge.  Written entirely in C# and leveraging the .NET 4.5 api stack (especially its self-hosted web service), the bridge software runs as a native Windows service consuming as little as 15mb of RAM.  
 
+Other changes were made to Armzilla's project, notably making the device configuration file a plaintext file and using nLog to provide more versatile logging options.  The author felt a plaintextfile is more conducive to backup regimens and trying out various configurations without having to hand-configure changes.  Copy the DeviceConfig.txt file to a safe location, then swap in a different one, restart the service and away you go!
 
-First off, the solution is divided into several projects:
+
+The solution is divided into several projects:
 
 **DeviceEditor** - This is a Windows desktop application that will configure the service (after its been installed and turned on).  It communicates with the service using a RESTful API (hats off to Armzilla!).
 
